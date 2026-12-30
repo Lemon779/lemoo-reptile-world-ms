@@ -1,0 +1,13 @@
+{
+ "killSwitch": {
+  "ads": false,
+  "paywall": false,
+  "leaderboard": true,
+  "daily": true,
+  "skills": true
+ },
+ "adsEnabled": false,
+ "paywallEnabled": false,
+ "minVersion": "0.2.0",
+ "message": ""
+}

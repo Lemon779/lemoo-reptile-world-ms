@@ -1,0 +1,22 @@
+{
+ "name": "Reptile World: Lemoo Terrarium",
+ "short_name": "Reptile World",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#243b0a",
+ "theme_color": "#243b0a",
+ "icons": [
+  {
+   "src": "assets-full/keyart/ch01_spring-terrarium_cover.webp",
+   "sizes": "1280x1280",
+   "type": "image/webp",
+   "purpose": "any"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Widget trạng thái",
+   "url": "widget.html"
+  }
+ ]
+}

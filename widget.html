@@ -1,0 +1,38 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Widget reptile-world</title>
+<style>body{margin:0;font-family:system-ui;background:linear-gradient(160deg,#14532d,#0b1f16);color:#fff;
+display:flex;align-items:center;justify-content:center;min-height:100vh;padding:14px;box-sizing:border-box}
+.card{background:rgba(255,255,255,.13);border:2px solid rgba(255,255,255,.3);border-radius:26px;padding:20px;
+width:min(360px,94vw);text-align:center;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.card img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+.bar{display:grid;grid-template-columns:26px 1fr 38px;gap:8px;align-items:center;margin:7px 0;text-align:left;font-weight:800}
+.track{height:12px;border-radius:999px;background:rgba(0,0,0,.45);overflow:hidden}
+.track i{display:block;height:100%;border-radius:999px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+a.btn{display:block;text-decoration:none;border-radius:15px;padding:13px 8px;font-weight:1000;
+background:linear-gradient(145deg,#84cc16,#22c55e);color:#12240f}
+a.ghost{background:rgba(255,255,255,.16);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+#need{background:rgba(0,0,0,.32);border-radius:999px;padding:7px 12px;font-weight:800}</style>
+</head><body><div class="card">
+<img src="assets-full/species/chameleon_2.webp" alt="🦎">
+<h2 style="margin:4px 0">🦎 <span id="name">Đang đọc…</span></h2>
+<p id="st">Đang đọc trạng thái…</p><p id="need"></p><div id="bars"></div>
+<div class="row"><a class="btn" href="index.html?act=feed">Cho ăn ngay</a>
+<a class="btn ghost" href="index.html?act=daily">🎁 Quà hằng ngày</a>
+<a class="btn ghost" href="index.html?act=collect">🧺 Thu thập</a>
+<a class="btn" href="index.html">Vào chăm sóc ▶</a></div></div>
+<script>
+try{const s=JSON.parse(localStorage.getItem("reptile-world-save-v1"));
+if(s&&s.creatures&&s.creatures[0]){const c=s.creatures[0];
+document.getElementById("name").textContent=c.name+" · Lớn "+Math.round(c.growth)+"%";
+document.getElementById("st").textContent="Cấp "+s.level+" · "+s.creatures.length+" bé · 🪙 "+s.coins+
+" · 🔥 chuỗi "+(s.dailyStreak||0)+" ngày";
+const rows=[["🍽",c.hunger,"#f59e0b"],["😊",c.happy,"#ec4899"],["❤",c.health,"#22c55e"]];
+document.getElementById("bars").innerHTML=rows.map(r=>
+'<div class="bar"><span>'+r[0]+'</span><div class="track"><i style="width:'+Math.round(r[1])+
+'%;background:'+r[2]+'"></i></div><span>'+Math.round(r[1])+'</span></div>').join("");
+const low=rows.slice().sort((a,b)=>a[1]-b[1])[0];
+document.getElementById("need").textContent=low[1]<50?"⚠ Cần chăm sóc ngay ("+low[0]+" "+Math.round(low[1])+"/100)":"✅ Bé đang ổn, ghé thăm nhé!";
+}else{document.getElementById("name").textContent="Bé mới chờ bạn";document.getElementById("st").textContent="Chưa có dữ liệu — vào game tạo mới nhé!";}
+}catch(e){document.getElementById("name").textContent="Bé mới chờ bạn";document.getElementById("st").textContent="Chưa có dữ liệu";}
+</script></body></html>

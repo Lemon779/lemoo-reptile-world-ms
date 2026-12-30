@@ -1,0 +1,46 @@
+{
+ "ads": {
+  "provider": "admob",
+  "status": "account_rejected_pending_reconsideration",
+  "rewarded_unit_id": "ca-app-pub-0000000000000000/0000000000",
+  "fallback": "house_ad_simulation_test_only",
+  "ads_enabled": false,
+  "note": "AdMob bị từ chối tiêu chí chương trình; chưa bật quảng cáo thật. Nút xem quảng cáo chạy house-ad mô phỏng ghi rõ TEST, thưởng thật trong game."
+ },
+ "pro": {
+  "entitlement": "pro",
+  "commerce_enabled": false,
+  "sandbox": true,
+  "products": [
+   {
+    "id": "coins_small",
+    "price_usd": 0.99,
+    "type": "consumable",
+    "coins": 130
+   },
+   {
+    "id": "coins_medium",
+    "price_usd": 3.49,
+    "type": "consumable",
+    "coins": 600
+   },
+   {
+    "id": "coins_large",
+    "price_usd": 6.99,
+    "type": "consumable",
+    "coins": 1500
+   },
+   {
+    "id": "starter_pro",
+    "price_usd": 1.39,
+    "type": "non_consumable"
+   },
+   {
+    "id": "unlock_lifetime",
+    "price_usd": 6.99,
+    "type": "non_consumable"
+   }
+  ],
+  "note": "Microsoft Digital Goods: 5 goi khop bang doi thu 25/12/2026, re 30.0-30.2% (coins_small san MS $0.99 bang gia doi thu +30% xu). MS_IAP_ENABLED=false, chua co Store ID/add-on Partner Center, chua bat tien that; gia hien cho khach chi tu getDetails(). Shop sandbox rieng ghi ro TEST."
+ }
+}

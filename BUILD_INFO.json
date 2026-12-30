@@ -1,0 +1,9 @@
+{
+  "name": "Reptile World: Lemoo Terrarium",
+  "version": "0.2.0",
+  "builtAt": "2026-12-30T03:55:37.269Z",
+  "distMB": 94.1,
+  "target": "microsoft",
+  "microsoftHost": "lemoo-reptile-world-ms.ptptptptc.workers.dev",
+  "note": "Microsoft Store PWA build (dist-ms); not uploaded."
+}

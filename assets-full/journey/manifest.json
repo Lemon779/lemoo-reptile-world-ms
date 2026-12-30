@@ -1,0 +1,307 @@
+{
+ "game": "reptile-world",
+ "pack": "journey-20261221",
+ "licence": "Original procedural LEMOO (PIL/numpy), commercial use, no credit",
+ "files": [
+  {
+   "path": "models3d/branch.glb",
+   "bytes": 70252,
+   "sha256": "fe9f1c09e765f92a799e11bb74ccbc89114d18de63c7ca230c931e33bbeb79d2"
+  },
+  {
+   "path": "models3d/crown.glb",
+   "bytes": 81632,
+   "sha256": "40056927401246aa1f254c1248a0adbf8cd6847a5b05eadef57e119b3c7d2316"
+  },
+  {
+   "path": "models3d/egg.glb",
+   "bytes": 70240,
+   "sha256": "68db248cdd74317cbfe46c50f738aeadf65d8e317823d54a2738e249b1625982"
+  },
+  {
+   "path": "models3d/gecko.glb",
+   "bytes": 51944,
+   "sha256": "04f4903bb829d11815985fb7238ecf8ed78d18dc9f12010aac0fac5a12f20755"
+  },
+  {
+   "path": "models3d/gem.glb",
+   "bytes": 81620,
+   "sha256": "811bdcce1b6ccdc77319ea422b714727859c535d9c6f0ff04402e22c465f201f"
+  },
+  {
+   "path": "models3d/lamp.glb",
+   "bytes": 46868,
+   "sha256": "003c0ad93450300e0a6b80dc2d9c0757dbb14ad664ecb8883af724b5a644fb58"
+  },
+  {
+   "path": "models3d/leaf.glb",
+   "bytes": 81624,
+   "sha256": "96858a43ad7b96a51bfa6b4b872d4bda18bef1ed0db5f7d69e04dfb1cb531eb6"
+  },
+  {
+   "path": "models3d/mushroom.glb",
+   "bytes": 58308,
+   "sha256": "7fbc3d8b08584c64f2256ce03d82de4e48e0058ae48e5296ee370ac31d58838e"
+  },
+  {
+   "path": "models3d/orb.glb",
+   "bytes": 81620,
+   "sha256": "3a0f153bff54d545a4dcdd96df1024990efd9308645a0515f4adba631e43737c"
+  },
+  {
+   "path": "models3d/rock.glb",
+   "bytes": 51908,
+   "sha256": "6ef5e6b5df40cfcd6091d52d2b394d2f7ded16f68d0a27d08e8a0ccecddad51b"
+  },
+  {
+   "path": "models3d/star.glb",
+   "bytes": 70216,
+   "sha256": "1a927a48a4dca7325a508a4c65b6cd4173f5f50d48e6098df3caeaedac07e2f0"
+  },
+  {
+   "path": "models3d/terrarium.glb",
+   "bytes": 70268,
+   "sha256": "b653abe8b70dc0873c2f4e852faffc6cda7cad0701acf5e0daa79031f01c45dd"
+  },
+  {
+   "path": "textures-pbr/branch-ao.webp",
+   "bytes": 11274,
+   "sha256": "7def5af6d11b0aecfe93ecd648f2150762f8cc0197fa4a876f6cde3ced25e927"
+  },
+  {
+   "path": "textures-pbr/branch-diffuse.webp",
+   "bytes": 436726,
+   "sha256": "4a046c80917c991e3a8930d4eff1f9f4686797ba4b20d886421cc1b2538b5cd0"
+  },
+  {
+   "path": "textures-pbr/branch-normal.webp",
+   "bytes": 17020,
+   "sha256": "7b639428b11c470d1c3a8a6a7ee39b990984b041d4eff15674473a72f6e3ac96"
+  },
+  {
+   "path": "textures-pbr/branch-roughness.webp",
+   "bytes": 10980,
+   "sha256": "250edf45687f8dd0e36715d91b29f2373f2854cb0676b4a401fd25e02a6b7cd5"
+  },
+  {
+   "path": "textures-pbr/crown-ao.webp",
+   "bytes": 11168,
+   "sha256": "69f60f0c43eb9689b4ca69dce96aa9fe3665e091cbb7b312f70eacee097d04c9"
+  },
+  {
+   "path": "textures-pbr/crown-diffuse.webp",
+   "bytes": 424176,
+   "sha256": "95b47495bc52c36c50ddccae39c0a961b6e803574d48d1213585fd3b0f9da345"
+  },
+  {
+   "path": "textures-pbr/crown-normal.webp",
+   "bytes": 17954,
+   "sha256": "881dbf9ccdc18e480fe2f2413dc8ba22bbb770f6e312bfb3344c6a9808f5f9cc"
+  },
+  {
+   "path": "textures-pbr/crown-roughness.webp",
+   "bytes": 11030,
+   "sha256": "1c84a9d55c047b3e39ce3ecb85b59cadea79e5d8283307781e7da8ab58ecd541"
+  },
+  {
+   "path": "textures-pbr/egg-ao.webp",
+   "bytes": 11212,
+   "sha256": "adfcb2663f5aee01c833997217fbd0f0e1ac6e4730d4fe2df2b1b1e298011f9f"
+  },
+  {
+   "path": "textures-pbr/egg-diffuse.webp",
+   "bytes": 420460,
+   "sha256": "99445ee242d5108556bc2e4981b56ed3c675383fce182a8ef619887ebf7f8f98"
+  },
+  {
+   "path": "textures-pbr/egg-normal.webp",
+   "bytes": 17000,
+   "sha256": "7a334f3bd793546e4dfed00d40aade47b61f15b285f63df66fbc5c472a47e059"
+  },
+  {
+   "path": "textures-pbr/egg-roughness.webp",
+   "bytes": 10936,
+   "sha256": "a6722a7ce411cb788fae302dd013caee800dee50eabab8fd889030160f5cd70a"
+  },
+  {
+   "path": "textures-pbr/gecko-ao.webp",
+   "bytes": 11066,
+   "sha256": "7cf8a4f4b420fb8173b0150a4ea2c80586bcd06429c11aca5eec42447b80ee54"
+  },
+  {
+   "path": "textures-pbr/gecko-diffuse.webp",
+   "bytes": 439824,
+   "sha256": "afaa78d593c8aedb97772891c08893124d9c6af5e588cb2b43074ab4683205c1"
+  },
+  {
+   "path": "textures-pbr/gecko-normal.webp",
+   "bytes": 16998,
+   "sha256": "e96eefadf648b105a505beed69922b2d4e486aed91727d30ba268d3a202ae9e8"
+  },
+  {
+   "path": "textures-pbr/gecko-roughness.webp",
+   "bytes": 10980,
+   "sha256": "d09e8587c59d6731b48d0d01ebca833975d1fa8c69ff9e856d1fe2520e7d9abe"
+  },
+  {
+   "path": "textures-pbr/gem-ao.webp",
+   "bytes": 11494,
+   "sha256": "b9515c42f5df328642d0c3dca9694526c4b1320377b8e9a659db12d226dd250e"
+  },
+  {
+   "path": "textures-pbr/gem-diffuse.webp",
+   "bytes": 440968,
+   "sha256": "03357c54a53e99b40d72b47424f10385924e81941ff160c0c30f87c93739e480"
+  },
+  {
+   "path": "textures-pbr/gem-normal.webp",
+   "bytes": 16836,
+   "sha256": "3ab17619d3581ea552cc120d3486c9f55808e01b359aed2e822ab06349e087e8"
+  },
+  {
+   "path": "textures-pbr/gem-roughness.webp",
+   "bytes": 10874,
+   "sha256": "9a3e09053b7ab39cd6c66eb3cf9c5209fb3994b2f1709ce2ea8a5a2ffcc34b72"
+  },
+  {
+   "path": "textures-pbr/lamp-ao.webp",
+   "bytes": 11512,
+   "sha256": "8311cf7b2c359676902425a786d46229de10b48f295533dc1464a315bb46170f"
+  },
+  {
+   "path": "textures-pbr/lamp-diffuse.webp",
+   "bytes": 438828,
+   "sha256": "a243757bd9ef8e46ca30b8f9ff345774da6f00852d4ca063551a72e71571cbdc"
+  },
+  {
+   "path": "textures-pbr/lamp-normal.webp",
+   "bytes": 16938,
+   "sha256": "522398b95fe0d35e5f5023e22d25387ed3fd2efa5ef7aab31fd9754c293b836e"
+  },
+  {
+   "path": "textures-pbr/lamp-roughness.webp",
+   "bytes": 10928,
+   "sha256": "87ac2822381290113590596de0cf9d72dca1a73d050c4896c0e054db5f8fa731"
+  },
+  {
+   "path": "textures-pbr/leaf-ao.webp",
+   "bytes": 11582,
+   "sha256": "66ac630a5a9052b206faff298bc72946b236752998d98a89c0d920f7539925a2"
+  },
+  {
+   "path": "textures-pbr/leaf-diffuse.webp",
+   "bytes": 435552,
+   "sha256": "e2187e3e0764f0d205e7c8da097c8e361ea2c6666d03abaab415258b04f5a20d"
+  },
+  {
+   "path": "textures-pbr/leaf-normal.webp",
+   "bytes": 16962,
+   "sha256": "8ae3e7ea5582d481669c70a710f0e222fe6e8b0520e729dc2768c25123b8b1c6"
+  },
+  {
+   "path": "textures-pbr/leaf-roughness.webp",
+   "bytes": 10864,
+   "sha256": "73acd5c1737c48b60e9e2f24865d6760e7fde547d1f151f2524eddabfffb6991"
+  },
+  {
+   "path": "textures-pbr/mushroom-ao.webp",
+   "bytes": 11592,
+   "sha256": "ad280ebdfc7ada5ea52867def2dee7682ceeef595ad2257aa6af43a4e594d687"
+  },
+  {
+   "path": "textures-pbr/mushroom-diffuse.webp",
+   "bytes": 428748,
+   "sha256": "e3c2cc1290aae5ccd40b5e458676f91fd6d2ce7b6921b76e7e02e85278abdaaf"
+  },
+  {
+   "path": "textures-pbr/mushroom-normal.webp",
+   "bytes": 17400,
+   "sha256": "2034d5d0edb9691ae6d1637a27049c11615bebbee192593436a04d3e55758de4"
+  },
+  {
+   "path": "textures-pbr/mushroom-roughness.webp",
+   "bytes": 10996,
+   "sha256": "ebc8b3eb55227001893912d148b3b41a7e7c7f1de76dd918629ff46cac8149d2"
+  },
+  {
+   "path": "textures-pbr/orb-ao.webp",
+   "bytes": 11452,
+   "sha256": "a79625d1b68d94f55d92d3d12f3d0a9810a0147f1c0e6df5b34a27b425771d01"
+  },
+  {
+   "path": "textures-pbr/orb-diffuse.webp",
+   "bytes": 435980,
+   "sha256": "893f1a705e68025c0e321faccdf3ca50418b7ea566bcb461be009e12e23ca5f7"
+  },
+  {
+   "path": "textures-pbr/orb-normal.webp",
+   "bytes": 16798,
+   "sha256": "ad3cd05598c7b76375a340aca3694c10d437bcb9723c72fde41efeeccd84eb51"
+  },
+  {
+   "path": "textures-pbr/orb-roughness.webp",
+   "bytes": 10894,
+   "sha256": "7ad338df4ef4764d1a9c7eb577d835741afec1945578b2ff7e52f3c72486a867"
+  },
+  {
+   "path": "textures-pbr/rock-ao.webp",
+   "bytes": 11184,
+   "sha256": "8fd5d0216125f64d7143a53cd46fe5ad8807b09862ae75f39cc00b5df3148f56"
+  },
+  {
+   "path": "textures-pbr/rock-diffuse.webp",
+   "bytes": 428618,
+   "sha256": "ec9ef99be8f4a1d9c6538aad6958cb6c8b2324f2aaaa693c1a8cda3c8ad2c573"
+  },
+  {
+   "path": "textures-pbr/rock-normal.webp",
+   "bytes": 16864,
+   "sha256": "a9cf115be37630aa060583ea8686e2de313b5813439bf12a2fb649ac210bfa22"
+  },
+  {
+   "path": "textures-pbr/rock-roughness.webp",
+   "bytes": 11010,
+   "sha256": "48d8d60e0b4fea961076ee9f68883edb19b25f73f78dbb057eed75e358134e9c"
+  },
+  {
+   "path": "textures-pbr/star-ao.webp",
+   "bytes": 11228,
+   "sha256": "13fe3f0359bedee2589ac65935212d367593c5d82f73fbbebfe860f0eedbfc7d"
+  },
+  {
+   "path": "textures-pbr/star-diffuse.webp",
+   "bytes": 427646,
+   "sha256": "beb844608222f51613dfb40425b6ced616d758f453ab4e679fd1dcc54277b99c"
+  },
+  {
+   "path": "textures-pbr/star-normal.webp",
+   "bytes": 16910,
+   "sha256": "9e08b27dc4ce701802c1b3b007670f22c0e8cefdc0a38aea74466c6736edb703"
+  },
+  {
+   "path": "textures-pbr/star-roughness.webp",
+   "bytes": 10824,
+   "sha256": "17e56a07f4724ad23ed9f98875ce4ce3fd9cbb0a8c2b638f18987570286bcad3"
+  },
+  {
+   "path": "textures-pbr/terrarium-ao.webp",
+   "bytes": 11408,
+   "sha256": "a637a64275396f511d6fa462cbb3d66943032d9a5a262ba88cff9fbabab6eee8"
+  },
+  {
+   "path": "textures-pbr/terrarium-diffuse.webp",
+   "bytes": 425996,
+   "sha256": "e5fc44d50121b5eee4a4692d5505d013620dca4034c2fb2ca638dea7ddebfdf8"
+  },
+  {
+   "path": "textures-pbr/terrarium-normal.webp",
+   "bytes": 16958,
+   "sha256": "58955cb2a74003c39220c0a859c0351c08a46180dc261e257579782fffb992a8"
+  },
+  {
+   "path": "textures-pbr/terrarium-roughness.webp",
+   "bytes": 10942,
+   "sha256": "a396e757cb75c5150ad271401114dbed0e0d2b0ff668a8029adcf4ec70d7e617"
+  }
+ ]
+}
